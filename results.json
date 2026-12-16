@@ -1,0 +1,375 @@
+{
+ "results": [
+  {
+   "model": "Rules",
+   "accuracy": 0.9333,
+   "macro_f1": 0.9338,
+   "ms_per_item": 0.0059,
+   "p95_ms": 0.0084,
+   "usd_per_1k": 0.0,
+   "challenge_accuracy": 0.3667,
+   "challenge_f1": 0.2315,
+   "cm": [
+    [
+     29,
+     0,
+     7
+    ],
+    [
+     0,
+     35,
+     1
+    ],
+    [
+     0,
+     0,
+     48
+    ]
+   ],
+   "challenge_cm": [
+    [
+     1,
+     0,
+     9
+    ],
+    [
+     0,
+     0,
+     10
+    ],
+    [
+     0,
+     0,
+     10
+    ]
+   ],
+   "errors": [
+    [
+     "how do i update the card used for the addon",
+     "billing",
+     "how-to"
+    ],
+    [
+     "hello team, how do i update the card used for the annual license cheers",
+     "billing",
+     "how-to"
+    ],
+    [
+     "hey the discoun twas not applied to my renewal cheers",
+     "billing",
+     "how-to"
+    ],
+    [
+     "hey how do i update the card used for the addon please help",
+     "billing",
+     "how-to"
+    ],
+    [
+     "so m yinvoice for my subscription looks wrong asap",
+     "billing",
+     "how-to"
+    ],
+    [
+     "quick one - nothing hpapens when i click the dashboard any ideas?",
+     "bug",
+     "how-to"
+    ]
+   ]
+  },
+  {
+   "model": "TF-IDF + SVM",
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "ms_per_item": 0.4468,
+   "p95_ms": 0.562,
+   "usd_per_1k": 0.0,
+   "challenge_accuracy": 0.5667,
+   "challenge_f1": 0.5495,
+   "cm": [
+    [
+     36,
+     0,
+     0
+    ],
+    [
+     0,
+     36,
+     0
+    ],
+    [
+     0,
+     0,
+     48
+    ]
+   ],
+   "challenge_cm": [
+    [
+     3,
+     4,
+     3
+    ],
+    [
+     2,
+     6,
+     2
+    ],
+    [
+     2,
+     0,
+     8
+    ]
+   ],
+   "errors": []
+  },
+  {
+   "model": "Embedding net",
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "ms_per_item": 0.2837,
+   "p95_ms": 0.3642,
+   "usd_per_1k": 0.0,
+   "challenge_accuracy": 0.5,
+   "challenge_f1": 0.4957,
+   "cm": [
+    [
+     36,
+     0,
+     0
+    ],
+    [
+     0,
+     36,
+     0
+    ],
+    [
+     0,
+     0,
+     48
+    ]
+   ],
+   "challenge_cm": [
+    [
+     3,
+     4,
+     3
+    ],
+    [
+     3,
+     6,
+     1
+    ],
+    [
+     3,
+     1,
+     6
+    ]
+   ],
+   "errors": []
+  },
+  {
+   "model": "Hybrid (no agent)",
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "ms_per_item": 0.1417,
+   "p95_ms": 0.9538,
+   "usd_per_1k": 0.0,
+   "challenge_accuracy": 0.6,
+   "challenge_f1": 0.5906,
+   "cm": [
+    [
+     36,
+     0,
+     0
+    ],
+    [
+     0,
+     36,
+     0
+    ],
+    [
+     0,
+     0,
+     48
+    ]
+   ],
+   "challenge_cm": [
+    [
+     4,
+     3,
+     3
+    ],
+    [
+     2,
+     6,
+     2
+    ],
+    [
+     2,
+     0,
+     8
+    ]
+   ],
+   "errors": []
+  }
+ ],
+ "curve": [
+  {
+   "n": 100,
+   "net_secs": 2.49,
+   "svm_test": 0.9833,
+   "svm_ch": 0.5667,
+   "net_test": 0.9917,
+   "net_ch": 0.5
+  },
+  {
+   "n": 200,
+   "net_secs": 2.25,
+   "svm_test": 1.0,
+   "svm_ch": 0.5333,
+   "net_test": 1.0,
+   "net_ch": 0.5333
+  },
+  {
+   "n": 400,
+   "net_secs": 3.67,
+   "svm_test": 1.0,
+   "svm_ch": 0.5667,
+   "net_test": 1.0,
+   "net_ch": 0.4667
+  }
+ ],
+ "train_secs": 3.04,
+ "loss": [
+  0.6683,
+  0.0841,
+  0.0123,
+  0.0048,
+  0.003,
+  0.0023,
+  0.0019,
+  0.0016,
+  0.0013,
+  0.0012,
+  0.001,
+  0.0009,
+  0.0008,
+  0.0007,
+  0.0006,
+  0.0006,
+  0.0005,
+  0.0005,
+  0.0004,
+  0.0004,
+  0.0004,
+  0.0004,
+  0.0003,
+  0.0003,
+  0.0003,
+  0.0003,
+  0.0003,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0002,
+  0.0001,
+  0.0001,
+  0.0001,
+  0.0001
+ ],
+ "acc": [
+  0.925,
+  0.9979,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "top": {
+  "billing": [
+   "for",
+   "refund",
+   "please refund",
+   "was",
+   "for the",
+   "addon",
+   "month",
+   "my"
+  ],
+  "bug": [
+   "the",
+   "page",
+   "dashboard",
+   "the dashboard",
+   "on the",
+   "broken",
+   "is broken",
+   "file upload"
+  ],
+  "how-to": [
+   "to",
+   "api",
+   "connect",
+   "how",
+   "where",
+   "teammate",
+   "project",
+   "rename"
+  ]
+ },
+ "routes": {
+  "rules": 103,
+  "svm": 17,
+  "agent": 0
+ },
+ "dist": {
+  "train": {
+   "how-to": 192,
+   "billing": 144,
+   "bug": 144
+  },
+  "test": {
+   "how-to": 48,
+   "bug": 36,
+   "billing": 36
+  }
+ }
+}

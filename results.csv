@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,ms_per_item,p95_ms,usd_per_1k,challenge_accuracy,challenge_f1
+Rules,0.9333,0.9338,0.0059,0.0084,0.0,0.3667,0.2315
+TF-IDF + SVM,1.0,1.0,0.4468,0.562,0.0,0.5667,0.5495
+Embedding net,1.0,1.0,0.2837,0.3642,0.0,0.5,0.4957
+Hybrid (no agent),1.0,1.0,0.1417,0.9538,0.0,0.6,0.5906

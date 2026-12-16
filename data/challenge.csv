@@ -1,0 +1,31 @@
+text,label
+there are two identical debits on my statement,billing
+cancel me and return what i paid,billing
+why is this month so expensive,billing
+my bank says you pulled 49 dollars,billing
+the vat number is missing from our bill,billing
+i got double dipped on fees,billing
+we were promised a credit that never showed,billing
+stop taking money from me,billing
+the trial ended and now i owe something?,billing
+can finance get a copy of what we spent,billing
+the screen goes white and stays that way,bug
+saving does nothing at all,bug
+it was fine on monday and now it is unusable,bug
+the spinner never ends,bug
+half of my records disappeared,bug
+the button is greyed out for no reason,bug
+it throws an exception when i upload,bug
+notifications arrive five times each,bug
+dates are showing as 1970,bug
+the site times out constantly,bug
+what's the process for adding a colleague,how-to
+"i'd like my files as a spreadsheet, possible?",how-to
+walk me through setting up sso,how-to
+not sure where the settings for language live,how-to
+could someone explain permissions,how-to
+trying to move a project to another workspace,how-to
+is dark mode a thing,how-to
+need to swap the owner of our account,how-to
+what do i press to archive old items,how-to
+guide me through importing contacts,how-to
